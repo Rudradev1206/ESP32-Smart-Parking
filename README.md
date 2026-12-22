@@ -2,7 +2,7 @@
 
 An automated parking management prototype built with an **ESP32** microcontroller, two IR obstacle sensors, an SG90 servo barrier gate, status LEDs, a 16×2 I2C LCD display, and a local Wi-Fi web dashboard.
 
-![Circuit Diagram](./circuit-diagram.png)
+![Circuit Diagram](./Circuit _Diag_youtube.png)
 
 ## Repository Contents
 
